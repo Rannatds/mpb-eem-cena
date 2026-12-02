@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@400;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Lato', Arial, sans-serif;
+    background-color: #E8E8E8;
+    color: #222222;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(90deg, #173B4A, #387A83);
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+nav {
+    background-color: #172D38;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+}
+
+nav a:hover {
+    color: #E7C98C;
+}
+
+main {
+    padding: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h2, h3 {
+    color: #245966;
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+.capa {
+    background-image: url("capa.jpg..jpeg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.capa h2 {
+    color: white;
+}
+
+.botao {
+    background-color: #245966;
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+}
+
+article, .artista {
+    background-color: white;
+    border: 1px solid #B7C7C8;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+.destaques {
+    text-align: center;
+}
+
+.destaques article {
+    display: inline-block;
+    width: 30%;
+    vertical-align: top;
+}
+
+article img, .artista img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.artista img {
+    width: 180px;
+    height: 180px;
+    float: left;
+    margin-right: 20px;
+}
+
+a {
+    color: #245966;
+}
+
+a:visited {
+    color: #654C78;
+}
+
+a:focus {
+    outline: 2px solid #D4A45F;
+}
+
+a:active {
+    color: #D4A45F;
+}
+
+table {
+    width: 100%;
+    border: 1px solid #245966;
+    border-collapse: separate;
+    border-spacing: 4px;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #B7C7C8;
+    padding: 12px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #245966;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #E1EEEE;
+}
+
+ul {
+    list-style-type: square;
+}
+
+ol {
+    list-style-type: decimal;
+}
+
+.curiosidade {
+    background-color: #D6E3E2;
+    padding: 25px;
+    border-left: 5px solid #387A83;
+}
+
+footer {
+    background-color: #172D38;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer a {
+    color: #E7C98C;
+}
+
+.marca {
+    font-size: 25px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}

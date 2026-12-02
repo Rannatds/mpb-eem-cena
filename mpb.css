@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@400;700&display=swap');
+
+/* ESTILO GERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Lato', Arial, sans-serif;
+    background-color: #F3E8D5;
+    color: #392B28;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(90deg, #632D36, #9B514A);
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 38px;
+    margin: 0;
+}
+
+header p {
+    font-style: italic;
+}
+
+/* MENU */
+
+nav {
+    background-color: #392B28;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #E5AD85;
+    text-decoration: underline;
+}
+
+/* CONTEÚDO */
+
+main {
+    padding: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h2, h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: #632D36;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+p {
+    font-size: 16px;
+}
+
+.capa {
+    background-image: url("capa.jpg.jpeg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+    margin-bottom: 35px;
+}
+
+.capa h2 {
+    color: white;
+    font-size: 32px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #632D36;
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* DESTAQUES */
+
+.destaques {
+    text-align: center;
+}
+
+article, .artista {
+    background-color: white;
+    border: 1px solid #D8C6AE;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+.destaques article {
+    display: inline-block;
+    width: 30%;
+    vertical-align: top;
+}
+
+article img, .artista img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.artista {
+    overflow: auto;
+}
+
+.artista img {
+    width: 180px;
+    height: 180px;
+    float: left;
+    margin-right: 20px;
+}
+
+/* LINKS */
+
+a {
+    color: #873F43;
+}
+
+a:visited {
+    color: #754D68;
+}
+
+a:focus {
+    outline: 2px solid #B86B50;
+}
+
+a:active {
+    color: #B86B50;
+}
+
+/* TABELAS */
+
+table {
+    width: 100%;
+    border: 1px solid #632D36;
+    border-collapse: separate;
+    border-spacing: 4px;
+    background-color: white;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #D8C6AE;
+    padding: 12px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #632D36;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #F3E8D5;
+}
+
+tr:nth-child(odd) {
+    background-color: #FFFFFF;
+}
+
+/* LISTAS */
+
+ul {
+    list-style-type: square;
+}
+
+ol {
+    list-style-type: decimal;
+}
+
+.curiosidade {
+    background-color: #E5D2B9;
+    padding: 25px;
+    border-left: 5px solid #B86B50;
+}
+
+/* RODAPÉ */
+
+footer {
+    background-color: #392B28;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer a {
+    color: #E5AD85;
+}
+
+/* IDENTIFICAÇÃO */
+
+.marca {
+    font-size: 25px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
